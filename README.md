@@ -10,3 +10,8 @@ All the filenames have been left the same and every file from the direct install
 I hope this all helps a future person looking for Google Earth Pro. 
 
 Google if you are somehow reading this, please, for the love of god, make the code public. 
+
+# Download
+
+Sadly, GitHub wont let me upload files greater than 25MB so you will have to get them from Google Drive
+https://drive.google.com/drive/folders/1BqRVd4r86-ZyljpJ4WYRoQaMoWgd5qtk
